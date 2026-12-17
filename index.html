@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fff0f6">
+  <title>Golu & Pillu — Our Little Love Story</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="floating-hearts" aria-hidden="true"></div>
+  <main class="shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Golu and Pillu home">♡ G + P</a>
+      <span class="date-pill">Since 13 · 12 · 2024</span>
+    </header>
+
+    <section class="screen active" id="welcome">
+      <div class="hero-card">
+        <span class="eyebrow">A tiny adventure made with love</span>
+        <div class="hero-photo-wrap">
+          <img class="hero-photo" src="images/first-memory.webp" alt="Our first photo together">
+          <span class="photo-sticker">our first photo ♡</span>
+        </div>
+        <h1>Hey, Golu! <span class="pink">♡</span></h1>
+        <p class="lead">Ready to play through the story of how one little request for notes turned into <em>us</em>?</p>
+        <p class="tiny-note">Warning: contains silly memories, butterflies and one very shy boy. 😂</p>
+        <button class="primary" id="startBtn">Start our story <span>→</span></button>
+      </div>
+    </section>
+
+    <section class="screen" id="story">
+      <div class="chapter-top"><span class="eyebrow" id="chapterLabel">CHAPTER 01</span><span class="progress-text" id="progressText">1 / 5</span></div>
+      <div class="progress"><span id="progressBar"></span></div>
+      <article class="story-card">
+        <div class="story-emoji" id="storyEmoji">📚</div>
+        <h2 id="storyTitle">Operation: Notes</h2>
+        <p class="story-copy" id="storyCopy"></p>
+        <div class="choice-area" id="choiceArea"></div>
+        <p class="feedback" id="feedback" aria-live="polite"></p>
+        <button class="primary hidden" id="continueBtn">Continue ♡</button>
+      </article>
+    </section>
+
+    <section class="screen" id="gallery">
+      <div class="section-heading">
+        <span class="eyebrow">LITTLE MOMENTS, BIG FEELINGS</span>
+        <h2>Our memory lane 📸</h2>
+        <p>A few little moments from our story so far.</p>
+      </div>
+      <div class="gallery-grid" id="galleryGrid"></div>
+      <button class="primary" id="letterBtn">Read your little letter 💌</button>
+    </section>
+
+    <section class="screen" id="letter">
+      <article class="letter-card">
+        <div class="letter-icon">💌</div>
+        <span class="eyebrow">A NOTE FOR YOU</span>
+        <h2>Gauravi,<br>Mera Baccha ♡</h2>
+        <p>It still makes me smile that I asked you for notes when what I really wanted was a reason to talk to you.</p>
+        <p>From our regular WhatsApp conversations to my shy smiles in college, you slowly became my favourite person to talk to.</p>
+        <p>And that unexpected “YES” during our argument? I was blushing because it was exactly what I had secretly hoped to hear.</p>
+        <p>13 December 2024 will always be a special date in our story. Thank you for turning my simple request for notes into the beginning of our story.</p>
+        <p class="signoff">With love,<br><strong>your TATTI 😂❤️</strong></p>
+        <div class="letter-photo"><img src="images/back-hug.webp" alt="A favourite memory together"></div>
+        <button class="primary" id="restartBtn">Play our story again ↻</button>
+      </article>
+    </section>
+
+    <footer>Made with a lot of love ♡</footer>
+  </main>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer">
+    <button class="close-lightbox" id="closeLightbox" aria-label="Close photo">×</button>
+    <img id="lightboxImage" src="" alt="Memory enlarged">
+    <p id="lightboxCaption"></p>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
